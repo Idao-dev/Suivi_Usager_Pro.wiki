@@ -136,6 +136,6 @@
 ---
 
 ## **Support**
-Pour toute assistance, rejoignez notre serveur [Discord](https://discord.gg/FD4DdWEQ) : [Discord](https://discord.gg/FD4DdWEQ).  
+Pour toute assistance, rejoignez notre serveur : [Discord](https://discord.gg/FD4DdWEQ).  
 En cas de problème, sauvegardez le fichier `app.log` dans un autre emplacement et faites des captures d’écran pour faciliter le diagnostic.
 
